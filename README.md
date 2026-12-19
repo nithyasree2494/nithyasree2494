@@ -1,28 +1,74 @@
-# Hi 👋, I'm Nithya Sree S
-### Aspiring Data Analyst | MBA (Finance) | Turning Data into Insights 📊
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF2E63&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Nithya+Sree+S;Aspiring+Data+Analyst;MBA+(Finance)+%7C+Chennai;Turning+Data+Into+Insights+%F0%9F%93%8A" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/nithyasreesivankutty/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nithya112403@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/nithyasree2494"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+</div>
 
 ---
 
 ### 🚀 About Me
-- 🎓 MBA (Finance) student | Aspiring Data Analyst
+
+- 🎓 **MBA (Finance)** student | Aspiring **Data Analyst**
 - 📍 Chennai, Tamil Nadu, India
 - 📊 I love finding stories hidden inside data!
-- 🌱 Currently learning: Python, Pandas, SQL & Power BI
+- 🌱 Currently learning: **Python, Pandas, NumPy, Matplotlib, SQL & Power BI**
+- 💡 Goal: To help businesses make smarter decisions with data
+- 📫 Reach me: **nithya112403@gmail.com**
 
-### 🛠️ Skills
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+---
+
+### 🛠️ Skills & Tools
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
 
 ### 📂 My Projects
-- **Vehicle-Insurance-Analysis** - Analyzed claims data using Excel & Power BI to find claim patterns & high-risk vehicles.
 
-### 📊 GitHub Stats
-![Nithya's GitHub stats](https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&theme=radical)
+| Project | Description | Tools Used |
+| :--- | :--- | :--- |
+| **Vehicle-Insurance-Analysis** | Analyzed claims data to find claim patterns, high-risk vehicles & claim amounts | Excel, Power BI |
+
+> ✨ More projects coming soon... Stay tuned!
+
+---
+
+### 📊 GitHub Stats & Streak
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&langs_count=7&theme=radical"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&theme=radical" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nithyasree2494&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
+</div>
+
+---
 
 ### 📫 Connect With Me
-- LinkedIn: [Your LinkedIn Link Here]
-- Email: [Your Email Here]
+
+- **LinkedIn:** https://www.linkedin.com/in/nithyasreesivankutty/
+- **Email:** nithya112403@gmail.com
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=nithyasree2494&label=Profile%20views&color=ff2e63&style=flat" alt="Profile Views" />
+  <br>
+  <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
+</div>
