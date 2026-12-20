@@ -12,8 +12,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="320" src="https://media1.tenor.com/m/Lc52wHrIp8sAAAAC/working-office.gif" />
-
+<img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 > 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
 > 
 > 📍 Chennai, Tamil Nadu, India
