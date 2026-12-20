@@ -60,7 +60,7 @@
 </p>
 ---
 
-### 📫 Connect With Me
+
 ## 📬 Connect With Me
 
 <p align="center">
@@ -78,7 +78,10 @@
 </p>
 
 <p align="center">
-  <i>Let's connect! I'm open to Data Analyst opportunities, internships & collabs ✨</i>
+ <i>✨ Open to Data Analyst | MIS Executive | Power BI Analyst Roles ✨</i>
 </p>
+
+<p align="center">
   <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
 </div>
+</p>
