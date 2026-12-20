@@ -11,6 +11,7 @@
 ---
 
 ## 🚀 About Me
+
 <img align="right" width="320" src="https://raw.githubusercontent.com/Anushka-coderx/Anushka-coderx/main/assets/data-analyst.gif" />
 
 > 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
@@ -24,7 +25,6 @@
 > 🎯 **Goal:** To help businesses make smarter decisions with data
 >
 > 📩 **Reach me:** nithya112403@gmail.com
-
 ---
 
 ### 🛠️ Skills & Tools
