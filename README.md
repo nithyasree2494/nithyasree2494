@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/Anushka-coderx/Anushka-coderx/main/assets/data-analyst.gif" />
+<img align="right" width="320" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
 > 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
 > 
