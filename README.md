@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="320" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+<img align="right" width="320" src="https://media1.tenor.com/m/Lc52wHrIp8sAAAAC/working-office.gif" />
 
 > 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
 > 
