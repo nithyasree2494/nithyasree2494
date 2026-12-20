@@ -61,12 +61,24 @@
 ---
 
 ### 📫 Connect With Me
+## 📬 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/nithyasreesivankutty/
-- **Email:** nithya112403@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/nithyasreesivankutty/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:nithya112403@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/nithyasree2494">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nithyasree2494&label=Profile%20views&color=ff2e63&style=flat" alt="Profile Views" />
-  <br>
+<p align="center">
+  <i>Let's connect! I'm open to Data Analyst opportunities, internships & collabs ✨</i>
+</p>
   <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
 </div>
