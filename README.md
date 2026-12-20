@@ -2,6 +2,10 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF2E63&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Nithya...;Aspiring+Data+Analyst;MBA+(Finance)+%7C+Chennai;Turning+Data+Into+Insights+%F0%9F%93%8A" alt="Typing SVG" />
 </div>
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=nithyasree2494&label=Profile%20views&color=8b5cf6&style=flat" alt="Profile Views" />
+</p>
+
 <div align="center">
   <a href="https://www.linkedin.com/in/nithyasreesivankutty/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:nithya112403@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
