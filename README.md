@@ -11,8 +11,10 @@
 ---
 
 ## 🚀 About Me
+<video align="right" width="320" autoplay loop muted playsinline>
+  <source src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/WhatsApp%20Video%202026-12-20%20at%2019.00.29.mp4" type="video/mp4">
+</video>
 
-<img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 > 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
 > 
 > 📍 Chennai, Tamil Nadu, India
