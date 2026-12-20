@@ -10,14 +10,19 @@
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
-- 🎓 **MBA (Finance)** student | Aspiring **Data Analyst**
-- 📍 Chennai, Tamil Nadu, India
-- 📊 I love finding stories hidden inside data!
-- 🌱 Currently learning: **Python, Pandas, NumPy, Matplotlib, SQL & Power BI**
-- 💡 Goal: To help businesses make smarter decisions with data
-- 📫 Reach me: **nithya112403@gmail.com**
+> 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
+> 
+> 📍 Chennai, Tamil Nadu, India
+>
+> 📊 I love finding stories hidden inside data!
+>
+> 🌱 **Currently Learning:** `Python` `Pandas` `NumPy` `Matplotlib` `SQL` `Power BI`
+>
+> 🎯 **Goal:** To help businesses make smarter decisions with data
+>
+> 📩 **Reach me:** nithya112403@gmail.com
 
 ---
 
