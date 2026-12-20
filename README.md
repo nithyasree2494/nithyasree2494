@@ -35,14 +35,15 @@
 
 ---
 
-### 📂 My Projects
+## 📂 My Projects
 
-| Project | Description | Tools Used |
-| :--- | :--- | :--- |
-| **Vehicle-Insurance-Analysis** | Analyzed claims data to find claim patterns, high-risk vehicles & claim amounts | Excel, Power BI |
+| 🚀 Project | 📝 Description | 🛠️ Tools Used | 🔗 Link |
+| :--- | :--- | :---: | :---: |
+| **[Vehicle-Insurance-Analysis](https://github.com/nithyasree2494/Vehicle-Insurance-Analysis)** | Analyzed claims data to find claim patterns, high-risk vehicles & claim amounts. | `Excel` `Power BI` | [View Project ➡️](https://github.com/nithyasree2494/Vehicle-Insurance-Analysis) |
 
-> ✨ More projects coming soon... Stay tuned!
-
+<p align="center">
+  <i>✨ More projects coming soon... Stay tuned! ✨</i>
+</p>
 ---
 
 ### 📊 GitHub Stats & Streak
