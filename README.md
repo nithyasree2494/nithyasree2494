@@ -47,19 +47,17 @@
 
 ### 📊 GitHub Stats & Streak
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&langs_count=7&theme=radical"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&theme=radical&hide_border=false&border_color=FF6B9D&bg_color=0D1117&title_color=FF6B9D&icon_color=FFD700&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&theme=radical" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&theme=radical&hide_border=false&border_color=FF6B9D&background=0D1117&ring=FF6B9D&fire=FFD700&currStreakLabel=FF6B9D" height="180" />
+</p>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nithyasree2494&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
-</div>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&theme=radical&hide_border=false&border_color=FF6B9D&bg_color=0D1117&title_color=FF6B9D&langs_count=6" height="150" />
+</p>
 ---
 
 ### 📫 Connect With Me
