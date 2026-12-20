@@ -11,7 +11,8 @@
 ---
 
 ## 🚀 About Me
-<img align="right" width="320" src="https://media.giphy.com/media/L1R1tvI9svkIWQg8i/giphy.gif" />
+<img align="right" width="340" src="https://media.giphy.com/media/3o7aCTPPm4OHfRLSH6/giphy.gif" />
+
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
 > 
 > 📍 Chennai, Tamil Nadu, India
