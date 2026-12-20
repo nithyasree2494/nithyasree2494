@@ -48,15 +48,15 @@
 ### 📊 GitHub Stats & Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&theme=radical&hide_border=false&border_color=FF6B9D&bg_color=0D1117&title_color=FF6B9D&icon_color=FFD700&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&hide_border=false&border_color=A855F7&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&theme=radical&hide_border=false&border_color=FF6B9D&background=0D1117&ring=FF6B9D&fire=FFD700&currStreakLabel=FF6B9D" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&theme=radical&hide_border=false&border_color=FF6B9D&bg_color=0D1117&title_color=FF6B9D&langs_count=6" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&hide_border=false&border_color=A855F7&bg_color=0D1117&title_color=C084FC&langs_count=6" height="150" />
 </p>
 ---
 
