@@ -14,7 +14,7 @@
 
 ---
 
-## <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/blob/main/gifs/rocket.gif?raw=true" width="40" /> About Me
+## <img src="rocket.gif" width="40" /> About Me
 <img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
