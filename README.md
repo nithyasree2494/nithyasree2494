@@ -65,11 +65,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithyasree2494&layout=compact&hide_border=false&border_color=A855F7&bg_color=0D1117&title_color=C084FC&langs_count=6" height="150" />
-</p>
-
-
 
 ## 📬 Connect With Me
 
