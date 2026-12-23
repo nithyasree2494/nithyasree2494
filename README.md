@@ -14,7 +14,7 @@
 
 ---
 
-## <img src="rocket.gif" width="30" /> About Me
+## <img src="rocket.gif" width="20" /> About Me
 <img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
@@ -44,7 +44,7 @@
 
 ---
 
-## <img src="pie.gif" width="30" /> My Projects
+## <img src="pie.gif" width="40" /> My Projects
 
 | 🚀 Project | 📝 Description | 🛠️ Tools Used | 🔗 Link |
 | :--- | :--- | :---: | :---: |
