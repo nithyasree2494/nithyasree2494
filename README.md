@@ -71,7 +71,7 @@
   <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
-## <img src="shine.gif" width="30" /> Quote for the day
+## <img src="spar.gif" width="30" /> Quote for the day
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
