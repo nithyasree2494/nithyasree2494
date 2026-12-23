@@ -14,7 +14,7 @@
 
 ---
 
-## <img src="https://em-content.zobj.net/source/apple/391/rocket_1f680.gif" width="40" /> About Me
+## <img src="rocket.gif" width="40" /> About Me
 <img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
