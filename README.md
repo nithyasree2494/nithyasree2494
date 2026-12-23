@@ -65,16 +65,8 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
-### 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nithyasree2494&theme=radical&no-frame=false&no-bg=false&margin-w=4" />
-</p>
-
-### 📈 My Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nithyasree2494&theme=react-dark&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=false" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
 
