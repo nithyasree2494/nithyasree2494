@@ -69,6 +69,11 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake.svg" />
+</p>
 
 ## 📬 Connect With Me
 
