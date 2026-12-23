@@ -55,7 +55,7 @@
 </p>
 
 
-### 📊 GitHub Stats & Streak
+## <img src="steak.gif" width="30" /> GitHub Stats & Streak
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&hide_border=false&border_color=A855F7&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
