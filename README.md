@@ -73,7 +73,7 @@
 ### 🐍 My Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ### 🗺️ Visitors From Around The World
