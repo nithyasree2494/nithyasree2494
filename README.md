@@ -14,7 +14,9 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="40" /> About Me
+## <p align="center">
+  <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="120" />
+</p> About Me
 <img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
