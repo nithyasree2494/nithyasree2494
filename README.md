@@ -76,7 +76,7 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
-## 📬 Connect With Me
+## <img src="con.gif" width="30" /> Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nithyasreesivankutty/">
