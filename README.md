@@ -44,7 +44,7 @@
 
 ---
 
-## <img src="project.gif" width="30" /> My Projects
+## <img src="pro1.gif" width="30" /> My Projects
 
 | 🚀 Project | 📝 Description | 🛠️ Tools Used | 🔗 Link |
 | :--- | :--- | :---: | :---: |
