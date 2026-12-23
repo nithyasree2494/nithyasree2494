@@ -65,21 +65,15 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
-
 ### 🐍 My Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
-### 🗺️ Visitors From Around The World
-
+### Quote for the day
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=nithyasree2494&label=Profile%20Views&color=8b5cf6&icon=5&pretty=true" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
 ## 📬 Connect With Me
