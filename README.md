@@ -70,6 +70,17 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
+### 🐍 My Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake.svg" />
+</p>
+
+### 🗺️ Visitors From Around The World
+
+<p align="center">
+  <img src="https://visitcount.itsvg.in/api?id=nithyasree2494&label=Profile%20Views&color=8b5cf6&icon=5&pretty=true" />
+</p>
 
 ## 📬 Connect With Me
 
