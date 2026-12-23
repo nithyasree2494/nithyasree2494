@@ -65,7 +65,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
-## <img src="py.gif" width="30" /> My Contribution Snake
+## <img src="py.gif" width="20" /> My Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
