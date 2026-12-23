@@ -66,6 +66,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nithyasree2494&theme=react-dark&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=false" />
+</p>
+
+<p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
