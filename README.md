@@ -101,13 +101,13 @@
   </a>
 </p>
 
-<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/5393e467-683f-414d-8e4c-8e1a4d21f348" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <p align="center">
  <i>✨ Open to Data Analyst | MIS Executive | Power BI Analyst Roles ✨</i>
 </p>
 
-<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/4e352d78-5911-4e78-bc24-606acd9c42b3" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <p align="center">
   <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
