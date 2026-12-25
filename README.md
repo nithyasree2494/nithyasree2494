@@ -28,8 +28,8 @@
 > 🎯 **Goal:** To help businesses make smarter decisions with data
 >
 > 📩 **Reach me:** nithya112403@gmail.com
----
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+### <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ### <img src="tools.gif" width="30" /> Skills & Tools
 
