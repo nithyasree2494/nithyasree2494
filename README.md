@@ -18,16 +18,16 @@
 <img align="right" width="320" src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/main/working-girl.gif" />
 
 🎓 **MBA (Finance) Student** | **Aspiring Data Analyst**
-> 
-> 📍 Chennai, Tamil Nadu, India
->
-> 📊 I love finding stories hidden inside data!
->
-> 🌱 **Currently Learning:** `Python` `Pandas` `NumPy` `Matplotlib` `SQL` `Power BI`
->
-> 🎯 **Goal:** To help businesses make smarter decisions with data
->
-> 📩 **Reach me:** nithya112403@gmail.com
+
+📍 Chennai, Tamil Nadu, India
+
+📊 I love finding stories hidden inside data!
+
+🌱 **Currently Learning:** `Python` `Pandas` `NumPy` `Matplotlib` `SQL` `Power BI`
+
+🎯 **Goal:** To help businesses make smarter decisions with data
+
+📩 **Reach me:** nithya112403@gmail.com
 
 ### <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
