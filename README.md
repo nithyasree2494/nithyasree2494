@@ -31,7 +31,7 @@
 ---
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="tools.gif" width="30" /> Skills & Tools
+### <img src="tools.gif" width="30" /> Skills & Tools
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -46,7 +46,7 @@
 ---
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="pie.gif" width="40" /> My Projects
+### <img src="pie.gif" width="40" /> My Projects
 
 | 🚀 Project | 📝 Description | 🛠️ Tools Used | 🔗 Link |
 | :--- | :--- | :---: | :---: |
@@ -58,7 +58,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="stat.gif" width="30" /> GitHub Stats & Streak
+### <img src="stat.gif" width="30" /> GitHub Stats & Streak
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nithyasree2494&show_icons=true&hide_border=false&border_color=A855F7&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
@@ -70,7 +70,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="py.gif" width="20" /> My Contribution Snake
+### <img src="py.gif" width="20" /> My Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
@@ -78,14 +78,14 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="spar.gif" width="30" /> Quote for the day
+### <img src="spar.gif" width="30" /> Quote for the day
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## <img src="con.gif" width="30" /> Connect With Me
+### <img src="con.gif" width="30" /> Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nithyasreesivankutty/">
