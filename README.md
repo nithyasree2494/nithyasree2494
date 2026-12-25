@@ -29,6 +29,7 @@
 >
 > 📩 **Reach me:** nithya112403@gmail.com
 ---
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/5d1c0b30-3c69-4b94-b9ad-37d5797d407c" />
 
 ## <img src="tools.gif" width="30" /> Skills & Tools
 
@@ -43,6 +44,7 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/be958259-d2ee-498a-9a1a-c20b77c37fed" />
 
 ## <img src="pie.gif" width="40" /> My Projects
 
@@ -54,6 +56,7 @@
   <i>✨ More projects coming soon... Stay tuned! ✨</i>
 </p>
 
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/04a57088-8dcf-4859-8dc1-ef15c5b38b00" />
 
 ## <img src="stat.gif" width="30" /> GitHub Stats & Streak
 
@@ -65,16 +68,22 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithyasree2494&hide_border=false&border_color=A855F7&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C084FC&dates=FFFFFF" height="180" />
 </p>
 
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/48a6aed9-3d5f-4d05-bf4d-ba589cefd83e" />
+
 ## <img src="py.gif" width="20" /> My Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nithyasree2494/nithyasree2494/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/215d5d3f-2c8c-48c4-8622-2320d47d7d7a" />
+
 ## <img src="spar.gif" width="30" /> Quote for the day
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
+
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/1d3bfff3-bc5b-4419-8a35-51e31c98da64" />
 
 ## <img src="con.gif" width="30" /> Connect With Me
 
@@ -92,9 +101,13 @@
   </a>
 </p>
 
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/5393e467-683f-414d-8e4c-8e1a4d21f348" />
+
 <p align="center">
  <i>✨ Open to Data Analyst | MIS Executive | Power BI Analyst Roles ✨</i>
 </p>
+
+<img width="542" height="41" alt="image" src="https://github.com/user-attachments/assets/4e352d78-5911-4e78-bc24-606acd9c42b3" />
 
 <p align="center">
   <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
