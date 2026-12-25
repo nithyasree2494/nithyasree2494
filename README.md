@@ -107,8 +107,6 @@
  <i>✨ Open to Data Analyst | MIS Executive | Power BI Analyst Roles ✨</i>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 <p align="center">
   <i>✨ Thanks for visiting my profile! Let's connect and grow together! ✨</i>
 </div>
