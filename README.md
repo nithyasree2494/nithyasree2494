@@ -12,9 +12,7 @@
   <a href="https://github.com/nithyasree2494"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
 </div>
 
----
-
-
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 ## 🚀 About Me
 
 ## <img src="rocket.gif" width="20" /> About Me
